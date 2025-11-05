@@ -1,2 +1,11 @@
 
 /* Your CSS Code here. */
+.holder {
+  display: flex;              /* Make items appear in a row */
+  justify-content: space-between; /* First and last touch screen edges, space in between */
+  flex-wrap: wrap;            /* If more items are added → move to next row instead of squashing */
+}
+
+.item {
+  flex: 0 0 auto;             /* Prevent items from squashing */
+}
